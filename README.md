@@ -128,8 +128,8 @@ sección **"Cómo trabaja el equipo de agentes"**. Es reusable tal cual en tus p
   Si te sirvió, déjale una estrella ⭐ y <strong>no olvides seguirnos</strong> para más 👇
 </p>
 <p align="center">
-  <a href="https://instagram.com/lomejordeia">
-    <img src="https://img.shields.io/badge/S%C3%ADguenos%20en%20Instagram-%40lomejordeia-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Síguenos en Instagram @lomejordeia"/>
+  <a href="https://instagram.com/luviandev">
+    <img src="https://img.shields.io/badge/S%C3%ADguenos%20en%20Instagram-%40luviandev-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Síguenos en Instagram @luviandev"/>
   </a>
 </p>
 
